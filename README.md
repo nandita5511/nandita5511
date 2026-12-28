@@ -3,9 +3,6 @@
 
 <h3 align="center">Software Engineer | Full Stack Developer | AI Enthusiast</h3>
 
-<p align="center">
-  I'm a Software Engineer at Wipro, passionate about building scalable full-stack applications and exploring AI-powered solutions.
-</p>
 
 - 🔭 I'm currently working as a **Software Engineer at Wipro**, contributing to full-stack development and AI-powered applications.
 - 🌱 I'm currently learning **Generative AI, Agentic AI, Python, React.js, and Data Structures & Algorithms**.
@@ -22,7 +19,7 @@
 <a href="https://www.linkedin.com/in/nandita-singh-5511ns/" target="_blank">
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:nandita5511@gmail.com">
 <img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="35" width="35" />
 </a>
 </p>
