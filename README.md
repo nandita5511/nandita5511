@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi 👋, I'm Nandita Singh!
 
-<!--
-**nandita5511/nandita5511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I'm currently working as a **Software Engineer at Wipro**, contributing to full-stack development and AI-powered applications.
+- 🌱 I'm currently learning **Generative AI, Agentic AI, Python, React.js, and Data Structures & Algorithms**.
+- 👯 I'm looking to collaborate on **Full Stack Development and AI-based projects**.
+- 🤝 I'm looking to explore **AI Agents, LLMs, and scalable software architectures**.
+- 💬 Ask me about **React.js, TypeScript, Python, FastAPI, REST APIs, and AI Integration**.
+- ⚡ Interested in building **intelligent applications that solve real-world problems**.
+- 📫 How to reach me: **[nandita5511@gmail.com)**
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
